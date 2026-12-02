@@ -8,6 +8,7 @@
 !/scripts/
 !/splunk/
 !/detections/
+!/tickets/
 
 # Never commit binaries or run logs
 /scripts/installers/
