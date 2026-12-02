@@ -1,0 +1,20 @@
+# Whitelist: ignore everything at the root, then allow only what belongs in the repo.
+# Keeps ISOs, VM disks, installers, logs and personal notes out of git.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/scripts/
+!/splunk/
+!/detections/
+
+# Never commit binaries or run logs
+/scripts/installers/
+/scripts/logs/
+*.msi
+*.exe
+*.zip
+*.iso
+*.vdi
+*.log
